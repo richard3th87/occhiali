@@ -1,0 +1,41 @@
+/* Display additivo 600x600: nero = trasparente. Superfici piccole, testo chiaro. */
+html, body, #app { inline-size: 100%; block-size: 100%; margin: 0; }
+body {
+  background: #000;
+  color: #f2f2f2;
+  font: 500 clamp(18px, 4.6vmin, 30px)/1.25 -apple-system, system-ui, "Segoe UI", Roboto, sans-serif;
+  overflow: hidden;
+}
+.app-shell {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  gap: 2.5vmin;
+  padding: 6vmin 7vmin;
+  box-sizing: border-box;
+}
+h1 { margin: 0; font-size: 1.05em; font-weight: 700; color: #ffd54a; letter-spacing: .02em; }
+.sub { color: #9ab; font-size: .78em; }
+.body { display: flex; flex-direction: column; gap: 2.2vmin; min-block-size: 0; overflow: hidden; }
+.big { font-size: 2.3em; font-weight: 800; line-height: 1; }
+.mid { font-size: 1.35em; font-weight: 700; }
+.row { display: flex; align-items: center; gap: 2vmin; flex-wrap: wrap; }
+.lbl { color: #9ab; font-size: .8em; }
+.kv { display: grid; grid-template-columns: auto 1fr; gap: .6vmin 4vmin; }
+.kv dt { color: #9ab; }
+.kv dd { margin: 0; font-weight: 700; text-align: end; }
+.ok { color: #7dffa8; }
+.warn { color: #ffb36b; }
+.dim { color: #8a8a8a; font-size: .8em; }
+.actions { display: flex; gap: 2.5vmin; flex-wrap: wrap; }
+button {
+  font: inherit; color: #fff; background: #1b2633; border: 2px solid #3d5266;
+  border-radius: 2.5vmin; padding: 1.6vmin 3.6vmin; min-block-size: 9vmin;
+}
+button.primary { background: #3a2f00; border-color: #ffd54a; color: #ffe17a; }
+button.step { min-inline-size: 9vmin; font-size: 1.3em; font-weight: 800; padding: .5vmin 2vmin; }
+:where(button, a, input):focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
+.menu { display: flex; flex-direction: column; gap: 2.2vmin; }
+.menu button { text-align: start; }
+.compass { inline-size: 22vmin; block-size: 22vmin; flex: none; }
+.list { display: flex; flex-direction: column; gap: 1.6vmin; overflow: hidden; }
+.list button { text-align: start; font-size: .85em; }

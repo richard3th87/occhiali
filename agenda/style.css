@@ -1,0 +1,29 @@
+html, body, #app { inline-size: 100%; block-size: 100%; margin: 0; }
+body {
+  background: #000; color: #f2f2f2; overflow: hidden;
+  font: 500 clamp(18px, 4.6vmin, 30px)/1.25 -apple-system, system-ui, "Segoe UI", Roboto, sans-serif;
+}
+.app-shell { display: grid; grid-template-rows: auto minmax(0, 1fr); gap: 2vmin; padding: 6vmin 7vmin; box-sizing: border-box; }
+header { display: flex; justify-content: space-between; align-items: baseline; }
+h1 { margin: 0; font-size: 1em; color: #7fb2ff; }
+.dim { color: #8a8a8a; font-size: .75em; }
+.next { color: #ffd54a; font-size: .8em; font-weight: 700; }
+.list { display: flex; flex-direction: column; gap: 1vmin; overflow-y: auto; scrollbar-width: none; padding: 1vmin .5vmin; }
+.giorno { color: #7fb2ff; font-size: .75em; font-weight: 700; margin-top: 1.5vmin; text-transform: uppercase; letter-spacing: .05em; }
+.ev {
+  font: inherit; color: #fff; background: none; border: 0; border-left: 4px solid #2e6fd6;
+  padding: .6vmin 2.5vmin; text-align: start; display: grid; grid-template-columns: 5.2em 1fr; column-gap: 2vmin;
+}
+.ev.personale { border-left-color: #c58bff; }
+.ev.passato { opacity: .45; }
+.ev .ora { font-weight: 800; font-variant-numeric: tabular-nums; }
+.ev .tit { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ev .luogo { grid-column: 2; color: #9ab; font-size: .75em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ev:focus-visible { outline: 3px solid #fff; outline-offset: 2px; border-radius: 1.5vmin; }
+.det { display: flex; flex-direction: column; gap: 2vmin; overflow-y: auto; }
+.det .tit { font-size: 1.3em; font-weight: 800; }
+.det .ora { color: #ffd54a; font-weight: 700; }
+.det .note { color: #ccc; font-size: .8em; white-space: pre-wrap; }
+button.back { font: inherit; color: #fff; background: #1b2633; border: 2px solid #3d5266; border-radius: 2.5vmin; padding: 1.4vmin 3.6vmin; align-self: start; }
+button.back:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
+.msg { color: #ffb36b; }
