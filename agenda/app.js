@@ -77,7 +77,8 @@ function vistaLista() {
     const g = giornoKey(e.S);
     if (g !== ultimo) { html += `<div class="giorno">${esc(etichettaGiorno(e.S))}</div>`; ultimo = g; }
     const passato = !e.allDay && e.E < Date.now();
-    html += `<button class="ev ${e.c === 'personale' ? 'personale' : ''} ${passato ? 'passato' : ''}" data-id="${e.id}">
+    const col = /^#[0-9a-f]{6}$/i.test(e.col || '') ? e.col : (e.c === 'personale' ? '#c58bff' : '#2e6fd6');
+    html += `<button class="ev ${passato ? 'passato' : ''}" style="border-left-color:${col}" data-id="${e.id}">
       <span class="ora">${e.allDay ? 'tutto il g.' : oraStr(e.S)}</span><span class="tit">${esc(e.t)}</span>
       ${e.l ? `<span class="luogo">${esc(e.l)}</span>` : ''}</button>`;
   }
